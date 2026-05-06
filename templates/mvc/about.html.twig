@@ -1,0 +1,15 @@
+{% extends 'base.html.twig' %} {% block body %}
+<div style="display: flex; gap: 20px">
+  <div style="flex: 1">
+    <h1>Om kursen MVC</h1>
+    <p>Kursen fokuserar på designmönstret MVC.</p>
+    <a href="https://github.com/dbwebb-se/mvc">Kursens Git-repo</a>
+  </div>
+  <div style="flex: 1">
+    <img src="{{ asset('img/mvc.png') }}" style="width: 100%" />
+    <a href="https://github.com/DITT-ANVANDARNAMN/DITT-REPO"
+      >Mitt GitHub-repo</a
+    >
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,14 @@
+{% extends 'base.html.twig' %}
+
+{% block body %}
+    <h1>API Dokumentation</h1>
+    <table style="width:100%; border:1px solid #ccc;">
+        {% for route in routes %}
+            <tr>
+                <td><strong>{{ route.name }}</strong></td>
+                <td>{{ route.description }}</td>
+                <td><a href="{{ route.path }}">Testa</a></td>
+            </tr>
+        {% endfor %}
+    </table>
+{% endblock %}

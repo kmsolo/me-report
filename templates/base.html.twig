@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Min MVC-sida</title>
+    <link rel="stylesheet" href="{{ asset('css/style.css') }}">
+</head>
+<body>
+    <nav>
+        <a href="{{ path('me_index') }}">Startsida</a> |
+        <a href="{{ path('app_about') }}">Om</a> |
+        <a href="{{ path('app_report') }}">Redovisning</a>
+        <a href="{{ path('app_lucky') }}">Lyckohjulet</a>
+        <a href="{{ path('app_api_index') }}">API</a>
+    </nav>
+    <hr>
+    {% block body %}{% endblock %}
+    <footer>
+        <p>&copy; {{ "now"|date("Y") }} Kenta - En pensionerad tekniker som lär sig Symfony!</p>
+        <p>Byggt med passion och lite PHP-magi.</p>
+    </footer>
+
+</body>
+</html>
